@@ -1,0 +1,19 @@
+{
+  "name": "c",
+  "version": "2.0.1",
+  "description": "auto deploy on render",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "render"
+  ],
+  "author": "vishv",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
